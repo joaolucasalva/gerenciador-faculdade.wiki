@@ -1,1 +1,1 @@
-as principais ações que uma faculdade realiza, desde cadastramento de novos alunos, cadastramento de professores, até validação de pagamentos, validação e aprovação de plano de aulas e ensino
+![](https://drive.google.com/file/d/10M3NG2noa8OlNXyriLHskniP_5MmFmVW/view?usp=sharing)
