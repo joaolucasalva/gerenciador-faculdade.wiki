@@ -1,0 +1,1 @@
+Este sistema tem como intuito suportar toda a faculdade, desde acesso de professores para envio de notas, cadastramento de atividades avaliativas, como também acesso dos próprios alunos.
