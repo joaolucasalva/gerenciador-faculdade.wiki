@@ -1,6 +1,6 @@
 Este sistema tem como intuito suportar toda a faculdade, desde acesso de professores para envio de notas, cadastramento de atividades avaliativas, como também acesso dos próprios alunos
 
-# Gerenciador de faculdade
+# Gerenciador de Faculdade
 As principais ações que uma faculdade realiza, desde cadastramento de novos alunos, cadastramento de professores, até validação de pagamentos, validação e aprovação de plano de aulas e ensino
 
 ### Nome Caso de Uso: gerenciador do portal de faculdade
